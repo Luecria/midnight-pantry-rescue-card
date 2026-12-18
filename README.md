@@ -20,6 +20,8 @@ A single late-night recipe card for miso-butter noodles with canned tuna, frozen
 > 3. Fold in tuna, noodles, peas, lemon, chili crisp. Toss 1-2 min until glossy and spoon-coating; loosen with splash of water if tight.
 > PRO TIP: Keep miso off a hard boil—whisk it with hot noodle water first so it stays silky, never grainy.
 
+Serving note: best eaten hot from the pan, with extra chili crisp or a soft-boiled egg on top.
+
 ## Run it
 
 ```sh

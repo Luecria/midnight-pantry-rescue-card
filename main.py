@@ -14,7 +14,7 @@ METHOD
 1. Bring 600 ml salted water to a boil; cook noodles 6 min. Add peas at min 5; reserve 120 ml water, drain.
 2. Same pan, low heat: melt butter, whisk in miso, then 60 ml reserved water until smooth.
 3. Fold in tuna, noodles, peas, lemon, chili crisp. Toss 1-2 min until glossy and spoon-coating; loosen with splash of water if tight.
-PRO TIP: Keep miso off a hard boil—whisk it with hot noodle water first so it stays silky, never grainy."""
+PRO TIP: Keep miso off a hard boil—whisk it into the hot reserved noodle water first, then melt in butter off heat so it stays silky and never grainy."""
 
 assert len(ENTRY) <= 950
 
